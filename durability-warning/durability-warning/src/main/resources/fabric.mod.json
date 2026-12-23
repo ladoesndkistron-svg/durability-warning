@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "durabilitywarn",
+  "version": "${version}",
+  "name": "Durability Warning",
+  "description": "Warns you when armor or a held tool is about to break.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.durabilitywarn.DurabilityWarning"] },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
